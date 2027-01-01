@@ -4,7 +4,7 @@ English | [简体中文](README_cn.md)
 
 A fast, native desktop Markdown editor built with Rust and [Rune](https://github.com/anomalyco/rune). Easy MD works directly on your local folders, supporting UTF-8 Markdown editing, live preview, built-in document themes, and read-only PDF viewing.
 
-![Markdown Workspace](docs/images/main_en.png)
+![Easy MD demo showing how to open a local note, add a Markdown task, preview the note, switch themes, and browse a PDF](docs/images/easy-md-demo-en.gif)
 
 ## Features
 
@@ -38,6 +38,8 @@ Settings are stored in `%LOCALAPPDATA%\EasyMD` by default on Windows. Set the `E
 App icons live in `crates/ui/assets/app-icon.svg`, `crates/ui/assets/app-icon.png`, and `crates/app/assets/easy-md.ico` (automatically embedded into `easy-md.exe` on Windows via `crates/app/build.rs`).
 
 ## Workspace & Organization
+
+![Markdown Workspace](docs/images/main_en.png)
 
 - Click the folder icon in the sidebar or press `Ctrl+Shift+O` to open a local folder. Right-click a workspace header to remove it from the sidebar while keeping local files intact (at least one workspace must remain when multiple are added).
 - Click `+` in the toolbar to create a new Markdown file or folder. Switch between card and list views anytime.
