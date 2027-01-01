@@ -1,6 +1,6 @@
 # Easy MD
 
-English | [简体中文](README_cn.md)
+English | [简体中文](README_zh.md)
 
 A fast, native desktop Markdown editor built with Rust and [Rune](https://github.com/anomalyco/rune). Easy MD works directly on your local folders, supporting UTF-8 Markdown editing, live preview, built-in document themes, and read-only PDF viewing.
 
