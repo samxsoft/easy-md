@@ -4,7 +4,7 @@
 
 使用 Rust 和 [Rune](https://github.com/anomalyco/rune) 构建的轻量级原生桌面 Markdown 编辑器。直接基于本地文件夹工作，支持 UTF-8 Markdown 编辑、实时预览、多套文档主题以及只读 PDF 预览。
 
-![Markdown 文件工作区](docs/images/main_cn.png)
+![Easy MD 功能演示：浏览本地笔记、编辑和预览 Markdown、切换阅读主题、翻阅 PDF](docs/images/easy-md-demo.gif)
 
 ## 核心特性
 
@@ -38,6 +38,8 @@ Windows 默认将配置保存在 `%LOCALAPPDATA%\EasyMD`，可通过环境变量
 应用图标资源位于 `crates/ui/assets/app-icon.svg`、`crates/ui/assets/app-icon.png` 与 `crates/app/assets/easy-md.ico`（Windows 构建时会通过 `crates/app/build.rs` 自动将图标和版本信息嵌入 `easy-md.exe`）。
 
 ## 管理工作区与文件
+
+![Markdown 文件工作区](docs/images/main_cn.png)
 
 - 点击左上角打开文件夹图标或按 `Ctrl+Shift+O` 添加本地目录。右键工作区名称可从侧栏移除并保留本地文件（存在多个工作区时至少保留一个）。
 - 点击工具栏 `+` 新建 Markdown 文件或文件夹，支持卡片视图与列表视图随时切换。
