@@ -33,5 +33,6 @@ description = "Markdown 文档"
 role = "editor"
 
 [nsis]
+installer-icon = "crates/app/assets/easy-md.ico"
 languages = ["SimpChinese", "English"]
 display-language-selector = false
