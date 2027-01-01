@@ -4,7 +4,7 @@
 
 使用 Rust 和 [Rune](https://github.com/anomalyco/rune) 构建的轻量级原生桌面 Markdown 编辑器。直接基于本地文件夹工作，支持 UTF-8 Markdown 编辑、实时预览、多套文档主题以及只读 PDF 预览。
 
-![Markdown 文件工作区](docs/images/main.png)
+![Markdown 文件工作区](docs/images/main_cn.png)
 
 ## 核心特性
 
