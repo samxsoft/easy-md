@@ -1,0 +1,40 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/app",
+    "crates/core",
+    "crates/markdown",
+    "crates/storage",
+    "crates/theme",
+    "crates/ui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_debug_implementations = "warn"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = "warn"
+pedantic = "warn"
+
+[workspace.dependencies]
+easy-md-core = { path = "crates/core" }
+easy-md-markdown = { path = "crates/markdown" }
+easy-md-storage = { path = "crates/storage" }
+easy-md-theme = { path = "crates/theme" }
+easy-md-ui = { path = "crates/ui" }
+rune = { git = "https://github.com/anomalyco/rune", rev = "080b6271e3f0d3e15b2d7c0a718265217a6a8084", features = ["windows-system-material"] }
+rune-kit = { git = "https://github.com/anomalyco/rune", rev = "080b6271e3f0d3e15b2d7c0a718265217a6a8084", features = ["markdown", "syntax", "math", "mermaid"] }
+rune-markdown = { git = "https://github.com/anomalyco/rune", rev = "080b6271e3f0d3e15b2d7c0a718265217a6a8084" }
+tempfile = "3"
+regex = "1"
+
+[profile.dev]
+debug = 0
+

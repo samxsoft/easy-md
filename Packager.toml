@@ -1,0 +1,37 @@
+# Easy MD 跨平台安装包配置（基于 Tauri 底层打包引擎 cargo-packager）
+#
+# 使用方法：
+#   1. 安装打包工具（仅首次）：cargo install cargo-packager --locked
+#   2. 构建安装包：cargo packager --release
+#      - Windows 仅构建 NSIS 安装向导：cargo packager --release --formats nsis
+#      - Windows 仅构建 MSI 安装包：  cargo packager --release --formats wix
+#      - macOS 构建 .app / .dmg：     cargo packager --release --formats app,dmg
+
+name = "easy-md"
+product-name = "Easy MD"
+version = "0.1.0"
+identifier = "com.easymd.app"
+description = "基于 Rust 和 Rune 构建的轻量原生 Markdown 编辑器"
+authors = ["Easy MD"]
+category = "Productivity"
+out-dir = "./target/release"
+before-packaging-command = "cargo build --release --locked -p easy-md"
+
+icons = [
+  "crates/app/assets/easy-md.ico",
+  "crates/ui/assets/app-icon.png",
+]
+
+[[binaries]]
+path = "easy-md"
+main = true
+
+[[file-associations]]
+extensions = ["md", "markdown"]
+name = "Markdown Document"
+description = "Markdown 文档"
+role = "editor"
+
+[nsis]
+languages = ["SimpChinese", "English"]
+display-language-selector = false

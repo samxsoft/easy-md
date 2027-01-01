@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#ffffff"/>
+
+  <!-- outer application shell -->
+  <defs>
+    <clipPath id="window-clip">
+      <rect x="94" y="52" width="1252" height="796" rx="48"/>
+    </clipPath>
+  </defs>
+  <rect x="94" y="52" width="1252" height="796" rx="48" fill="#f4f4f4"/>
+  <rect x="94" y="52" width="286" height="796" fill="#f4f4f4" clip-path="url(#window-clip)"/>
+  <rect x="94" y="52" width="1252" height="796" rx="48" fill="none" stroke="#111111" stroke-width="4"/>
+
+  <!-- left workspace column -->
+  <text x="126" y="111" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#111111">Logo</text>
+  <rect x="124" y="138" width="222" height="42" rx="21" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+  <text x="145" y="164" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#333333">文件名搜索</text>
+  <circle cx="322" cy="159" r="8" fill="none" stroke="#111111" stroke-width="2"/>
+  <line x1="328" y1="165" x2="334" y2="171" stroke="#111111" stroke-width="2"/>
+
+  <text x="132" y="224" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="700" fill="#111111">文件树</text>
+  <text x="140" y="270" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#111111">▾ 项目文档</text>
+  <text x="162" y="308" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#333333">README.md</text>
+  <text x="162" y="346" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#333333">当前文件.md</text>
+  <text x="162" y="384" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#333333">技术记录.md</text>
+  <text x="140" y="432" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#111111">▸ 设计规范</text>
+  <text x="140" y="476" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#111111">▸ 发布计划</text>
+  <line x1="130" y1="518" x2="342" y2="518" stroke="#111111" stroke-width="2"/>
+  <text x="132" y="556" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#555555">最近打开</text>
+  <text x="150" y="594" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#333333">CHANGELOG.md</text>
+  <text x="150" y="632" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#333333">API-参考.md</text>
+
+  <!-- tab strip begins after the left column -->
+  <text x="402" y="107" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#111111">README.md</text>
+  <text x="548" y="107" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#111111">当前文件.md</text>
+  <rect x="704" y="76" width="170" height="43" rx="14" fill="#ffffff" stroke="#111111" stroke-width="3"/>
+  <text x="730" y="104" font-family="Microsoft YaHei, sans-serif" font-size="16" fill="#111111">产品说明.md</text>
+  <text x="892" y="106" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#111111">other.md</text>
+  <text x="1016" y="106" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#111111">日志.md</text>
+  <text x="1124" y="106" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#111111">□</text>
+  <text x="1170" y="106" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#111111">×</text>
+
+  <!-- inset central editor region -->
+  <rect x="406" y="148" width="902" height="652" rx="24" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+  <text x="460" y="208" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#111111">Markdown 编辑区</text>
+  <line x1="460" y1="236" x2="1254" y2="236" stroke="#111111" stroke-width="2"/>
+  <text x="460" y="300" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#111111">文档标题</text>
+  <text x="460" y="350" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#333333">这里是中央编辑区域。</text>
+  <text x="460" y="386" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#333333">正文、标题、列表、代码等内容都在这里编辑。</text>
+  <rect x="460" y="438" width="794" height="106" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <text x="486" y="476" font-family="Consolas, monospace" font-size="15" fill="#222222"># Markdown 内容</text>
+  <text x="486" y="510" font-family="Consolas, monospace" font-size="15" fill="#222222">正文内容...</text>
+  <text x="460" y="612" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#555555">编辑　源码　预览</text>
+
+  <!-- bottom status inside outer shell -->
+  <line x1="116" y1="806" x2="1324" y2="806" stroke="#111111" stroke-width="2"/>
+  <text x="132" y="830" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#333333">已保存</text>
+  <text x="238" y="830" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#555555">D:\Markdown\当前文件.md</text>
+  <text x="1080" y="830" font-family="Microsoft YaHei, sans-serif" font-size="14" fill="#555555">128 字 · UTF-8</text>
+</svg>

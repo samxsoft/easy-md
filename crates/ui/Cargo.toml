@@ -1,0 +1,42 @@
+[package]
+name = "easy-md-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rune.workspace = true
+rune-kit.workspace = true
+rune-markdown.workspace = true
+easy-md-storage.workspace = true
+rfd = "0.18"
+dirs = "7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+easy-md-core.workspace = true
+easy-md-markdown.workspace = true
+easy-md-theme.workspace = true
+katex-rs = { version = "0.4.1", default-features = false }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+# quiet-md's PDF path renders the HTML page in WebView2 and uses PrintToPdf.
+webview2-com = "0.38"
+windows = { version = "0.61", features = [
+    "Data_Pdf", "Storage_Streams", "Win32_System_WinRT",
+    "Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_Com",
+    "Win32_System_Memory", "Win32_UI_WindowsAndMessaging",
+] }
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints.rust]
+# The WebView2/Win32 bindings expose the native COM and windowing calls used
+# by quiet-md. All unsafe operations stay inside the small Windows backend.
+unsafe_code = "allow"
+
+[lints.clippy]
+all = "warn"
+pedantic = "warn"
+
+

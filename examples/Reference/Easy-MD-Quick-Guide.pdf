@@ -1,0 +1,84 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 8 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Length 915 >>
+stream
+q
+0.05 0.10 0.18 rg
+0 740 595 102 re f
+1 1 1 rg
+BT /F2 26 Tf 56 792 Td (Easy MD) Tj ET
+0.70 0.80 0.95 rg
+BT /F1 12 Tf 56 766 Td (Sample Reference PDF  |  Read-Only Preview Demo) Tj ET
+0.14 0.16 0.20 rg
+BT /F2 18 Tf 56 690 Td (1. Overview) Tj ET
+BT /F1 12 Tf 56 662 Td (This 2-page PDF is included in the examples/ workspace so you can) Tj ET
+BT /F1 12 Tf 56 644 Td (immediately test Easy MD's built-in read-only PDF viewer.) Tj ET
+0.94 0.96 0.98 rg
+56 510 483 108 re f
+0.09 0.41 0.80 RG 1.5 w
+56 510 483 108 re S
+0.14 0.16 0.20 rg
+BT /F2 13 Tf 74 592 Td (Viewer Controls) Tj ET
+BT /F1 11 Tf 74 568 Td (- Page Up / Page Down: Navigate between pages) Tj ET
+BT /F1 11 Tf 74 550 Td (- Ctrl+Plus / Ctrl+Minus / Ctrl+0: Zoom in, out, or reset) Tj ET
+BT /F1 11 Tf 74 532 Td (- Fit Width / Fit Page: Toggle page fitting in the footer) Tj ET
+0.45 0.50 0.58 rg
+BT /F1 10 Tf 56 44 Td (Easy MD Examples  -  Page 1 of 2) Tj ET
+Q
+endstream
+endobj
+8 0 obj
+<< /Length 708 >>
+stream
+q
+0.05 0.10 0.18 rg
+0 780 595 62 re f
+1 1 1 rg
+BT /F2 18 Tf 56 804 Td (Easy MD  -  Page 2) Tj ET
+0.14 0.16 0.20 rg
+BT /F2 18 Tf 56 720 Td (2. Workspace Highlights) Tj ET
+BT /F1 12 Tf 56 692 Td (- Local-first folder management with card and list views) Tj ET
+BT /F1 12 Tf 56 672 Td (- 6 built-in Markdown document themes synced to HTML and PDF export) Tj ET
+BT /F1 12 Tf 56 652 Td (- Customizable editor font family and size (12 px - 32 px)) Tj ET
+BT /F1 12 Tf 56 632 Td (- Bilingual English and Simplified Chinese interface) Tj ET
+BT /F1 12 Tf 56 612 Td (- Tab context menu, outline minimap, and in-file Find & Replace) Tj ET
+0.45 0.50 0.58 rg
+BT /F1 10 Tf 56 44 Td (Easy MD Examples  -  Page 2 of 2) Tj ET
+Q
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000263 00000 n 
+0000000399 00000 n 
+0000000469 00000 n 
+0000000544 00000 n 
+0000001510 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+2269
+%%EOF
